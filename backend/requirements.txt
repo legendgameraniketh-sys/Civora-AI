@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+anthropic
+sqlalchemy
+pymupdf
+python-docx
+pandas
+reportlab
+scikit-learn
+python-multipart
+python-dotenv
+httpx
+pytest
+groq
